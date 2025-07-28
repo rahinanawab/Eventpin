@@ -9,7 +9,29 @@ public class EventTest extends BaseTest {
         eventPage = new Event();
         eventPage.navigateToEventPage();
         eventPage.setAddbtn();
+        eventPage.setName();
+        eventPage.setBannerimage();
+        eventPage.setCategories();
+        eventPage.setEventlink();
+        eventPage.setStartdate();
+        eventPage.setStarttime();
+        eventPage.setEnddate();
+        eventPage.setEndtime();
+        eventPage.setVenue();
+        eventPage.setVendor();
+        eventPage.setLocation();
+        eventPage.setAddress1();
+        eventPage.setAddress2();
+        eventPage.setCity();
+        eventPage.setState();
+        eventPage.setZipcode();
+        eventPage.setCustom_recurrence();
+        eventPage.setPincolor();
+        eventPage.setPinicon();
+        eventPage.setDescription();
+        eventPage.setParkinginfo();
+        eventPage.setAgeRange(20, -40);
+        eventPage.setAddeventBtn();
         eventPage.navigateTodiscoverPage();
-
     }
 }

@@ -21,7 +21,7 @@ public class Login extends BasePage {
 
     public void loginbutton() throws InterruptedException {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(60));
-        Thread.sleep(4000);
+        Thread.sleep(5000);
 
         WebElement loginBtnElement = wait.until(ExpectedConditions.elementToBeClickable(loginbtn));
         loginBtnElement.click();
@@ -40,8 +40,9 @@ public class Login extends BasePage {
         driver.findElement(loginButton).click();
     }
 
-    public boolean isLoginSuccessful() {
+    public boolean isLoginSuccessful() throws InterruptedException {
         return driver.getCurrentUrl().contains("https://eventpin-api.mazedigital.us/");
+
     }
 }
 

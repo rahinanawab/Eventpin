@@ -10,13 +10,16 @@ import java.time.Duration;
 
 public class OrganizationEdit extends BasePage{
     private final By acco = By.xpath("//div[@class='MuiAvatar-root MuiAvatar-circular MuiAvatar-colorDefault css-t76jb0-MuiAvatar-root']");
-    private final By org = By.xpath("(//div[@class='MuiBox-root css-fl4iwt'])[4]");
+    private final By org = By.xpath("(//div[@class='MuiBox-root css-fl4iwt'])[8]");
     private final By hamburg = By.cssSelector(".MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.css-715at-MuiSvgIcon-root");
     private final By editOrg = By.xpath("//li[2]/parent::ul[@class='MuiList-root MuiList-padding css-h4y409-MuiList-root']//li[2]");
-//    private final By orgasvenue = By.cssSelector(".MuiTypography-root.MuiTypography-body2.MuiFormControlLabel-label.Mui-disabled.css-1aswb9c-MuiTypography-root");
     private final By orgasvenue1 = By.cssSelector(".MuiFormControlLabel-root.MuiFormControlLabel-labelPlacementEnd.css-j204z7-MuiFormControlLabel-root");
     private final By subscribebutton = By.xpath("//button[normalize-space()='Subscribe']");
     private final By basicplan = By.xpath("//button[normalize-space()='Upgrade to Basic']");
+    private final By coupon = By.cssSelector("div[class='MuiDialogContent-root css-3fgd3y-MuiDialogContent-root'] div div button");
+    private final By promocode = By.xpath("//input[@placeholder='Enter promo code']");
+    private final By applybutton = By.xpath("//button[normalize-space()='Apply']");
+    private final By continuebutton = By.xpath("//button[normalize-space()='Continue']");
     private final By cardno = By.xpath("//input[@id='cardNumber']");
     private final By cardexpiry = By.xpath("//input[@id='cardExpiry']");
     private final By cardcvc = By.xpath("//input[@id='cardCvc']");
@@ -50,7 +53,7 @@ public class OrganizationEdit extends BasePage{
         editorgoption.click();
         Thread.sleep(1000);
             String baseUrl = "https://eventpin-api.mazedigital.us/account/organizations/";
-            String dynamicOrgId = "9fd5deae-2e14-4ced-a50c-21e27c74db4c";
+            String dynamicOrgId = "4ce2d7a8-e9e5-4c73-880e-ffca4875c076";
             String fullUrl = baseUrl + dynamicOrgId;
             driver.get(fullUrl);
             driver.navigate().refresh();
@@ -76,6 +79,15 @@ public class OrganizationEdit extends BasePage{
         WebElement basic = wait.until(ExpectedConditions.presenceOfElementLocated(basicplan));
         basic.click();
         Thread.sleep(1000);
+        WebElement couponsign = wait.until(ExpectedConditions.presenceOfElementLocated(coupon));
+        couponsign.click();
+        Thread.sleep(1000);
+        WebElement promo = wait.until(ExpectedConditions.presenceOfElementLocated(promocode));
+        promo.sendKeys("flat10");
+        Thread.sleep(1000);
+        driver.findElement(applybutton).click();
+        driver.findElement(continuebutton).click();
+
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(40));
         driver.findElement(cardno).sendKeys("4242424242424242");
 

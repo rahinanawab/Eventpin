@@ -1,13 +1,12 @@
 package TestCases;
 
 import org.testng.annotations.Test;
-import pageObjects.OrganizationEdit;
-import pageObjects.OrganizationEditVenue;
+import pageObjects.OrganizationEditVenueVendor;
 
-public class OrganizationEditVenueTest extends BaseTest {
+public class OrganizationEditVenueVendorTest extends BaseTest {
     @Test(priority = 5, dependsOnMethods = "TestCases.LoginTest.testLogin")
     public void testOrgedit() throws InterruptedException {
-        organizationEditVenuePage = new OrganizationEditVenue();
+        organizationEditVenuePage = new OrganizationEditVenueVendor();
         organizationEditVenuePage.accountorg();
         organizationEditVenuePage.setHamburg();
     }
