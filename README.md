@@ -4,7 +4,7 @@
 
 **A smart event management platform for users and organizations.**
 
-EventHub is an event management application that enables users to create, discover, and manage events through dedicated User and Organization flows. With flexible subscription plans, the platform unlocks premium features that allow users to personalize events using custom pin colors and icons, creating a more organized and visually engaging event experience.
+EventPin is an event management application that enables users to create, discover, and manage events through dedicated User and Organization flows. With flexible subscription plans, the platform unlocks premium features that allow users to personalize events using custom pin colors and icons, creating a more organized and visually engaging event experience.
 
 ## ✨ Features
 
@@ -19,7 +19,7 @@ EventHub is an event management application that enables users to create, discov
 
 ## 📱 About the App
 
-EventHub is designed to simplify event planning and discovery for both individuals and organizations. Users can browse and join exciting events, while organizations can create, manage, and promote their own events through a dedicated management interface.
+EventPin is designed to simplify event planning and discovery for both individuals and organizations. Users can browse and join exciting events, while organizations can create, manage, and promote their own events through a dedicated management interface.
 
 Subscription plans unlock advanced customization options, allowing organizers to personalize event locations with unique pin colors and icons, making events easier to identify and manage.
 
@@ -40,7 +40,7 @@ The platform is ideal for:
 5. Publish events and keep attendees updated.
 6. Discover and participate in events effortlessly.
 
-## 🎯 Why Use EventHub?
+## 🎯 Why Use EventPin?
 
 - Create and manage events with ease
 - Explore events from organizations and communities
